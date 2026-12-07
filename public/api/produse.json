@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "denumire": "Cappuccino",
+    "pret": 45,
+    "descriere": "Espresso cu lapte cald și spumă fină.",
+    "disponibil": true
+  },
+  {
+    "id": 2,
+    "denumire": "Ceai verde",
+    "pret": 30,
+    "descriere": "Ceai verde chinezesc, servit cu miere și lămâie.",
+    "disponibil": false
+  },
+  {
+    "id": 3,
+    "denumire": "Cheesecake",
+    "pret": 55,
+    "descriere": "Prăjitură cu cremă de brânză și sos de fructe de pădure.",
+    "disponibil": true
+  }
+]

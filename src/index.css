@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background-color: var(--fundal);
+  color: var(--text);
+}
+
+.pagina {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.pagina h1 {
+  margin: 0 0 16px;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 42px;
+  font-weight: normal;
+  letter-spacing: 1px;
+  color: var(--accent);
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: normal;
+  color: var(--accent);
+}
+
+.detalii {
+  background-color: var(--card);
+  border: 1px solid var(--bordura);
+  border-radius: 14px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 18px rgba(60, 40, 20, 0.06);
+}
+
+.pret {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.detalii a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+button {
+  padding: 9px 20px;
+  margin-right: 12px;
+  background-color: var(--accent);
+  color: var(--text-pe-accent);
+  border: none;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.eroare {
+  color: #b3261e;
+  font-weight: bold;
+}
+
+.linie-cos {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: var(--card);
+  border: 1px solid var(--bordura);
+  border-radius: 14px;
+  padding: 14px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 18px rgba(60, 40, 20, 0.06);
+}
+
+.linie-cos h3 {
+  flex: 1;
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.linie-cos .pret {
+  margin: 0;
+}
+
+.cantitate {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cantitate button {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  margin: 0;
+}
+
+.total-cos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--bordura);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.mesaj-indisponibil {
+  font-style: italic;
+}
+
+.livrare {
+  margin-top: 20px;
+}
+
+.bara {
+  height: 8px;
+  background-color: var(--bordura);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bara-umplere {
+  height: 100%;
+  background-color: var(--accent);
+}
+
+.cautare {
+  width: 100%;
+  padding: 10px 18px;
+  background-color: var(--card);
+  color: var(--text);
+  border: 1px solid var(--bordura);
+  border-radius: 999px;
+  font-size: 16px;
+}
+
+.cautare:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.pret-mediu {
+  margin: 12px 0 20px;
+  font-style: italic;
+}

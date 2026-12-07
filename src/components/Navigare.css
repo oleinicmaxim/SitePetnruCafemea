@@ -1,0 +1,28 @@
+.navigare {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--bordura);
+}
+
+.navigare a {
+  padding: 8px 18px;
+  border-radius: 999px;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.navigare a:hover {
+  background-color: var(--bordura);
+}
+
+.navigare a.active {
+  background-color: var(--accent);
+  color: var(--text-pe-accent);
+}
